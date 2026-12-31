@@ -1,6 +1,6 @@
 cask "osumtimer" do
-  version "1.4.1"
-  sha256 "a94b66c67abb1404c9a558f743408f7b4c7472f81fdb8abb990d9307d117d841"
+  version "1.5.0"
+  sha256 "6758256e7a9d1294bbcfe9b6f426bbf5a6890c1c8ad27f1f131de4b29a2fb613"
 
   url "https://github.com/vigneshmr/osumtimer/releases/download/v#{version}/OsumTimer-#{version}.dmg"
   name "OsumTimer"
